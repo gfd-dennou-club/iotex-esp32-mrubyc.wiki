@@ -16,6 +16,7 @@ rbenv をインストールする.
 $ cd $HOME
 $ git clone https://github.com/rbenv/rbenv.git $HOME/.rbenv
 ```
+
 パスを通す
 ```
 $ echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> $HOME/.bashrc  
@@ -27,8 +28,15 @@ ruby-build をインストール．
 $ mkdir -p "$(rbenv root)"/plugins  
 $ git clone https://github.com/rbenv/ruby-build.git "$(rbenv root)"/plugins/ruby-build  
 ```
-Ruby 本家のページで最新版の CRuby のバージョンを確認すると，2020/03/20 時点での最新版は 2.6.5 であったので, それをインストールする.
+Ruby 本家のページで最新版の CRuby のバージョンを確認すると、2020/03/20 時点での最新版は 2.6.5 であったので、それをインストールする。
 ```
 $ sudo apt-get install -y libssl-dev libreadline-dev zlib1g-dev　　
 $ rbenv install 2.6.5　　
+```
+上のコマンドで、 ruby 2.6.2pXX (2019-XX-XX revision XXXXXX) [x86_64-linux] のように出力されれば大丈夫です。  
+
+mruby のインストール  
+mruby をインストールする。現状，mruby-2.x は mruby/c には使えないので、1.4.1 をインストールする。
+```
+$ rbenv install mruby-1.4.1
 ```
