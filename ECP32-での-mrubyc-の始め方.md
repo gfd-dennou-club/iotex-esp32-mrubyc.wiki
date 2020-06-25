@@ -7,7 +7,7 @@ UARTをPCで使用できるようにする内臓USBシリアルコンバータ�
 
 ### 次にmruby/c環境の作成をする<br>
 mrubyのビルドにはCRubyが必要となります。  
-ここでは複数のRubyをシステム内に共存させるためのツール**rbenv**を使用する。  
+ここでは複数のRubyをシステム内に共存させるためのツール**rbenv**を使用します。  
 
 ### Rubyをインストール<br>
 rbenv をインストールする.  
@@ -21,4 +21,9 @@ $ git clone https://github.com/rbenv/rbenv.git $HOME/.rbenv
 $ echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> $HOME/.bashrc  
 $ echo 'eval "$(rbenv init -)"' >> $HOME/.bashrc  
 $ source .bashrc  
+```
+ruby-build をインストール．  
+```
+$ mkdir -p "$(rbenv root)"/plugins  
+$ git clone https://github.com/rbenv/ruby-build.git "$(rbenv root)"/plugins/ruby-build  
 ```
