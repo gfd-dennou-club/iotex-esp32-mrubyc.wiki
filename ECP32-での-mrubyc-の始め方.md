@@ -12,5 +12,7 @@ mrubyのビルドにはCRubyが必要となります。
 ### Rubyをインストール<br>
 rbenv をインストールする.  
 
-'''$ cd $HOME
-$ git clone https://github.com/rbenv/rbenv.git $HOME/.rbenv'''
+```
+$ cd $HOME
+$ git clone https://github.com/rbenv/rbenv.git $HOME/.rbenv
+```
