@@ -1,8 +1,6 @@
-## ESP32ボードをmrubycで動かすためのチュートリアル
-
-### まず必要なものは、ESP32チップを搭載したボードです。
-
-ボードについてはGPIOのピンのが外にどのように接続されているか、
+## ESP32ボードをmrubycで動かすためのチュートリアル<br>
+### まず必要なものは、ESP32チップを搭載したボードです。<br>
+ボードについてはGPIOのピンのが外にどのように接続されているか、<br>
 
 UARTをPCで使用できるようにする内臓USBシリアルコンバータが含まれているか
 
@@ -18,5 +16,5 @@ mrubyのビルドにはCRubyが必要となります。
 
 rbenv をインストールする.
 
-```$ cd $HOME
-$ git clone https://github.com/rbenv/rbenv.git $HOME/.rbenv```
+`$ cd $HOME 
+$ git clone https://github.com/rbenv/rbenv.git $HOME/.rbenv`
