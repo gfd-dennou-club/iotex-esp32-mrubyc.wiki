@@ -18,5 +18,8 @@ mrubyのビルドにはCRubyが必要となります。
 
 rbenv をインストールする.
 
-`$ cd $HOME
-$ git clone https://github.com/rbenv/rbenv.git $HOME/.rbenv`
+`
+$ cd $HOME
+
+$ git clone https://github.com/rbenv/rbenv.git $HOME/.rbenv
+`
