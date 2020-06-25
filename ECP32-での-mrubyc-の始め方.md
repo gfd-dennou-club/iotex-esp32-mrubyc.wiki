@@ -18,3 +18,7 @@ $ git clone https://github.com/rbenv/rbenv.git $HOME/.rbenv
 ```
 パスを通す
 ```
+$ echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> $HOME/.bashrc  
+$ echo 'eval "$(rbenv init -)"' >> $HOME/.bashrc  
+$ source .bashrc  
+```
