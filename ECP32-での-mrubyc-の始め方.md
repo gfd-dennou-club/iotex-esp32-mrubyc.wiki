@@ -12,4 +12,10 @@ UARTをPCで使用できるようにする内臓USBシリアルコンバータ�
 
 mrubyのビルドにはCRubyが必要となります。
 
-ここでは複数のRubyをシステム内に共存させるためのツール**rbent**を使用する。
+ここでは複数のRubyをシステム内に共存させるためのツール**rbenv**を使用する。
+
+### Rubyをインストール
+
+rbenv をインストールする.
+`$ cd $HOME
+$ git clone https://github.com/rbenv/rbenv.git $HOME/.rbenv`
