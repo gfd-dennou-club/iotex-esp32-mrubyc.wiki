@@ -44,5 +44,11 @@ $ rbenv install mruby-1.4.1
 動作確認  
 [ITOC の公開しているドキュメント (ハンズオン 1)](https://www.s-itoc.jp/activity/research/mrubyc/mrubyc_tutorial/ESP32/867)  
 を元にPC上でHello World を実行する。  
+
+mruby/cはマイコンだけでなく、パソコンでも動きます。
+ここでは確認のためにPC上でmruby/cを用いたプログラミングによって**Hello World!**を出力します。
+Makefileやmain.cなどがすでにできているリポジトリを用意しました。git cloneしてください
+
+
 [ITOC の公開しているドキュメント (ハンズオン 2)](https://www.s-itoc.jp/activity/research/mrubyc/mrubyc_tutorial/ESP32/873)  
 を元にマイコン上でHello World を実行する。
