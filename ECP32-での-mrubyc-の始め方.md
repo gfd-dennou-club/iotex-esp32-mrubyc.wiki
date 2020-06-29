@@ -41,7 +41,7 @@ mruby をインストールする。現状，mruby-2.x は mruby/c には使え�
 $ rbenv install mruby-1.4.1
 ```
 
-動作確認
+動作確認  
 [ITOC の公開しているドキュメント (ハンズオン 1)](https://www.s-itoc.jp/activity/research/mrubyc/mrubyc_tutorial/ESP32/867)  
 を元にPC上でHello World を実行する。  
 [ITOC の公開しているドキュメント (ハンズオン 2)](https://www.s-itoc.jp/activity/research/mrubyc/mrubyc_tutorial/ESP32/873)  
