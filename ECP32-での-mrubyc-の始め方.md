@@ -76,7 +76,8 @@ TOP から Serial flasher config を選択し、"Default serial port" を先に�
 $ make  
 ```  
 ### マイコンへの書き込みと標準出力の表示  
-マイコンに書き込むのは make flash コマンド、準出力を表示するのは make monitor コマンドです。  
+マイコンに書き込むのは make flash コマンド、  
+標準出力を表示するのは make monitor コマンドです。  
 まとめて make flash monitor としても良いです。  
 また、 puts や print で何らかの情報を書き出すようにしている場合は make monitor する必要があります。  
 プログラムのマイコンへの書き込みが終了すれば, "Leaving...." "Hard resetting via RTS pin..." といった表示がなされます。  
