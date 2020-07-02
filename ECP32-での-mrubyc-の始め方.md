@@ -52,9 +52,9 @@ $ git clone https://github.com/gfd-dennou-club/iotex-esp32-mrubyc.git mrubyc-00-
 $ cd mrubyc-00-hello-world  
 ```  
 ### プログラムの作成
-mruby/c のコードはプロジェクトディレクトリ内の mrblib/loops 以下に置く。  
-mrblib/loops/master.rb というファイルを作成し, 以下のようなプログラムを書き込む。  
-このプログラムは 5 秒毎に "Hello World!" を延々と表示するものである。  
+mruby/c のコードはプロジェクトディレクトリ内の mrblib/loops 以下に置きます。  
+mrblib/loops/master.rb というファイルを作成し, 以下のようなプログラムを書き込みます。  
+このプログラムは 5 秒毎に "Hello World!" を延々と表示するものです。  
 ```
 1 while true  
 2   puts "Hello World!"  
@@ -62,7 +62,16 @@ mrblib/loops/master.rb というファイルを作成し, 以下のようなプ�
 4 end  
 ```
 ### ビルドする前に
-ビルドする前に、 ESP32 のデバイス名の確認を行う。  
-ESP32 は /dev/tty* というデバイス名で認識されていることが普通である。  
-/dev/tty* を調べ, "USB" と付くもの or tty.<USB-Serial の型番> を探す。  
- Linux の場合は /dev/ttyUSB0 となるのが普通である。  
+ビルドする前に、 ESP32 のデバイス名の確認を行います。  
+ESP32 は /dev/tty* というデバイス名で認識されていることが一般的です。  
+/dev/tty* を調べ, "USB" と付くもの or tty.<USB-Serial の型番> を探します。  
+Linux の場合は /dev/ttyUSB0 となるのが一般的です。  
+
+### ビルド  
+make コマンドを用いてビルドする  
+ESP32 のデバイス名を確認した後に、make コマンドを実行します。  
+プロジェクトのディレクトリで最初に make コマンドを実行した時には 以下の例のように config menu が表示されます。  
+TOP から Serial flasher config を選択し、"Default serial port" を先に調べたデバイス名にします。  
+```
+$ make  
+```  
