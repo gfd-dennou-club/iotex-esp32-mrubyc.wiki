@@ -72,4 +72,4 @@ make && ./main
 確認出来たら**ctrl+C**でプログラムを終了しましょう。
 
 [ITOC の公開しているドキュメント (ハンズオン 2)](https://www.s-itoc.jp/activity/research/mrubyc/mrubyc_tutorial/ESP32/873)    
-を元にマイコン上でHello World を実行する。  
+を元にESP32上で動作する Hello World プログラムを作成します。
