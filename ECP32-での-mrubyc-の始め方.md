@@ -50,4 +50,14 @@ IoTexの[mrubyc環境利用の基礎知識](http://www.gfd-dennou.org/arch/iotex
 $ cd ~/esp  
 $ git clone https://github.com/gfd-dennou-club/iotex-esp32-mrubyc.git mrubyc-00-hello-world  
 $ cd mrubyc-00-hello-world  
-```
+```  
+### プログラムの作成
+mruby/c のコードはプロジェクトディレクトリ内の mrblib/loops 以下に置く。  
+mrblib/loops/master.rb というファイルを作成し, 以下のようなプログラムを書き込む。  
+このプログラムは 5 秒毎に "Hello World!" を延々と表示するものである。  
+'''
+1 while true  
+2   puts "Hello World!"  
+3   sleep 5  
+4 end  
+'''
