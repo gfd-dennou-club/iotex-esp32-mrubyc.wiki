@@ -42,34 +42,3 @@ $ rbenv install mruby-1.4.1
 ```
 
 ## 動作確認  
-[ITOC の公開しているドキュメント (ハンズオン 1)](https://www.s-itoc.jp/activity/research/mrubyc/mrubyc_tutorial/ESP32/867)  
-を元にPC上でHello World を実行する。  
-
-mruby/cはマイコンだけでなく、パソコンでも動きます。
-ここでは確認のためにPC上でmruby/cを用いたプログラミングによって**Hello World!**を出力します。  
-Makefileやmain.cなどがすでにできているリポジトリを用意しました。git cloneしてください。  
-*git clone  
-```
-cd $HOME/esp  
-git clone https://github.com/hasumikin/hello-mrubyc-world-posix  
-cd hello-mrubyc-world-posix  
-```
-
-* Rubyプログラムを書く  
-mrblib/loops/master.rb をテキストエディタで開き、以下の内容にして保存します。
-```
-while true  
-  puts "Hello World!"  
-  sleep 1  
-end  
-```
-* ビルド、実行
-```
-make && ./main
-```
-以下の画面になれば成功です！
-1秒ごとにHello　World!が出力されます！
-確認出来たら**ctrl+C**でプログラムを終了しましょう。
-
-[ITOC の公開しているドキュメント (ハンズオン 2)](https://www.s-itoc.jp/activity/research/mrubyc/mrubyc_tutorial/ESP32/873)    
-を元にESP32上で動作する Hello World プログラムを作成します。
