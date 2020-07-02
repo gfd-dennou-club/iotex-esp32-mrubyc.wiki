@@ -55,9 +55,9 @@ $ cd mrubyc-00-hello-world
 mruby/c のコードはプロジェクトディレクトリ内の mrblib/loops 以下に置く。  
 mrblib/loops/master.rb というファイルを作成し, 以下のようなプログラムを書き込む。  
 このプログラムは 5 秒毎に "Hello World!" を延々と表示するものである。  
-'''
+```
 1 while true  
 2   puts "Hello World!"  
 3   sleep 5  
 4 end  
-'''
+```
