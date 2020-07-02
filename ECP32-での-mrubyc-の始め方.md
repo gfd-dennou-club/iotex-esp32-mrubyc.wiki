@@ -42,4 +42,4 @@ $ rbenv install mruby-1.4.1
 ```
 
 ## 動作確認  
-IoTexのmrubyc環境利用の基礎知識[http://www.gfd-dennou.org/arch/iotex/es/mrubyc_2020/lecture_mrubyc_00-basic.htm]
+IoTexの(mrubyc環境利用の基礎知識)[http://www.gfd-dennou.org/arch/iotex/es/mrubyc_2020/lecture_mrubyc_00-basic.htm]
