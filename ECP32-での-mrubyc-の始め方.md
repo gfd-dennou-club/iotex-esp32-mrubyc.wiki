@@ -61,3 +61,8 @@ mrblib/loops/master.rb というファイルを作成し, 以下のようなプ�
 3   sleep 5  
 4 end  
 ```
+### ビルドする前に
+ビルドする前に、 ESP32 のデバイス名の確認を行う。  
+ESP32 は /dev/tty* というデバイス名で認識されていることが普通である。  
+/dev/tty* を調べ, "USB" と付くもの or tty.<USB-Serial の型番> を探す。  
+ Linux の場合は /dev/ttyUSB0 となるのが普通である。  
