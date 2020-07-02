@@ -42,4 +42,12 @@ $ rbenv install mruby-1.4.1
 ```
 
 ## 動作確認  
-IoTexの[mrubyc環境利用の基礎知識](http://www.gfd-dennou.org/arch/iotex/es/mrubyc_2020/lecture_mrubyc_00-basic.htm)
+IoTexの[mrubyc環境利用の基礎知識](http://www.gfd-dennou.org/arch/iotex/es/mrubyc_2020/lecture_mrubyc_00-basic.htm)を見ながらHello Warldを表示するプログラムを書く。   
+
+### プロジェクトの作成　　
+基本的に ESP-IDF 環境と同じなので, ESP-IDF 環境がインストールされているディレクトリ (ここでは $HOME/esp) 以下にプロジェクト用のディレクトリを作る. GitHub から clone する.
+```
+$ cd ~/esp  
+$ git clone https://github.com/gfd-dennou-club/iotex-esp32-mrubyc.git mrubyc-00-hello-world  
+$ cd mrubyc-00-hello-world  
+```
