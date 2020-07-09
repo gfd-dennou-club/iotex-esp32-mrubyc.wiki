@@ -4,4 +4,4 @@
 $ cd ~/esp
 $ git clone https://github.com/gfd-dennou-club/iotex-esp32-mrubyc.git mrubyc-02-pwm
 $ cd mrubyc-02-pwm
-'''
+```
