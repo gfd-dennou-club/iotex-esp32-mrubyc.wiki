@@ -54,3 +54,9 @@ LCDに最初の10秒間"Hello! from ESP"と表示させ、その後に時刻を�
 6   end
 7 end
 ```
+# コンパイルと実行
+コンパイルと実行を行う。
+```
+$ make
+$ make flash monitor
+```
