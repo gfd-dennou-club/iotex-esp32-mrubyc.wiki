@@ -4,6 +4,6 @@
 
 ## [AD変換](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/wiki/AD%E5%A4%89%E6%8F%9B-%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0)  
 
-##[I2C]()  
+## [I2C]()  
 
-##[wifi,NTP]()
+## [wifi,NTP]()
