@@ -58,3 +58,4 @@ mrblib/loops/master.rb に以下のように書く。
 $ make
 $ make flash monitor
 ```
+実行する。 ログに現在の New York や上海の現在時刻が表示されているのがわかる。
