@@ -55,6 +55,6 @@ mrblib/loops/master.rb に以下のように書く。
 ```
 コンパイルと実行を行います。
 ```
-make
-make flash monitor
+$ make
+$ make flash monitor
 ```
