@@ -53,3 +53,8 @@ mrblib/loops/master.rb に以下のように書く。
 42   sleep(2)
 43 end
 ```
+コンパイルと実行を行います。
+```
+make
+make flash monitor
+```
