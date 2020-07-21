@@ -7,11 +7,10 @@ $ cd mrubyc-02-pwm
 ```
 ###  圧電ブザー
 mrblib/loops/master.rb に以下のように書く.  
-```
+``` ruby
 1 pwm0 = PWM.new( 15 )
-2 
-3 pwm0.freq(5000)
-4 pwm0.duty(128)
+2 pwm0.freq(5000)
+3 pwm0.duty(128)
 ```
 1 行目: インスタンスの作成. スピーカの接続されているピン (GPIO 15) を使う設定に.  
 　　クラスの定義は mrblib/models/pwm.rb  
