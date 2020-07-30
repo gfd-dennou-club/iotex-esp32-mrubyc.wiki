@@ -17,3 +17,9 @@ mrblib/loops/master.rb に以下のように書く。
 8 HTTPClient.init("http://foo.bar/)  #URL 指定
 9 HTTPClient.invoke()
 ```
+## プログラムの実行  
+以下のように実行する
+``` ruby
+$ make 
+$ make flash monitor
+```
