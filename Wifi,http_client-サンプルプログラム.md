@@ -30,8 +30,8 @@ $ make flash monitor
 ## プログラムの実行結果
 URLにアクセスした結果としてhtml文が表示される
 （例）
-''' html
+``` html
 </html>
 ~中略~
 </html>
-'''
+```
