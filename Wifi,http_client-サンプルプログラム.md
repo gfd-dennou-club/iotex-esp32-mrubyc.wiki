@@ -6,7 +6,7 @@
 
 ## プログラムの書き方  
 mrblib/loops/master.rb に以下のように書く。
-''' ruby
+``` ruby
 1 # coding: utf-8
 2 
 3 WiFi.init()
@@ -16,4 +16,4 @@ mrblib/loops/master.rb に以下のように書く。
 7 
 8 HTTPClient.init("http://foo.bar/)  #URL 指定
 9 HTTPClient.invoke()
-'''
+```
