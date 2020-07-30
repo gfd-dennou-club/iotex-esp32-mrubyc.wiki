@@ -17,6 +17,9 @@ mrblib/loops/master.rb に以下のように書く。
 8 HTTPClient.init("http://foo.bar/)  #URL 指定
 9 HTTPClient.invoke()
 ```
+4行目で、使用するwi-fiのSSID及びパスワードをそれぞれ" "の中に入れる
+8行目で、サイトのURLを(" ")の中に入れる
+  
 ## プログラムの実行  
 以下のように実行する
 ```
@@ -25,3 +28,10 @@ $ make flash monitor
 ```
   
 ## プログラムの実行結果
+URLにアクセスした結果としてhtml文が表示される
+（例）
+''' html
+</html>
+~中略~
+</html>
+'''
