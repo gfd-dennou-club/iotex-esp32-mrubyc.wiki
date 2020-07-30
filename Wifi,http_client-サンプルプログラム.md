@@ -19,7 +19,9 @@ mrblib/loops/master.rb に以下のように書く。
 ```
 ## プログラムの実行  
 以下のように実行する
-``` ruby
+```
 $ make 
 $ make flash monitor
 ```
+  
+## プログラムの実行結果
