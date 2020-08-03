@@ -33,7 +33,7 @@ $ make flash monitor
 #Lチカとスイッチ
 スイッチとLEDを連動させたプログラムです。
 mrblib/loops/master.rb に以下のように書きます。
-''' ruby
+``` ruby
 1  led1 = Pin.new( 13, Pin::OUT )
 2  sw1  = Pin.new( 34, Pin::IN, Pin::PULL_UP )
 3 
