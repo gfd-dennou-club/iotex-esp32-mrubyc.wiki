@@ -7,7 +7,7 @@ $ cd mrubyc-03-adc
 ```
 ## サーミスタ温度計での測定
 mrblib/loops/master.rb を以下のように変更します。
-```
+``` ruby
 # インスタンスの作成
 # A/D 変換 初期化
 adc = ADC.new( 39, ADC::ATTEN_11DB, ADC::WIDTH_12BIT ) 
@@ -17,7 +17,6 @@ B = 3435.0
 To = 25.0
 V = 3300.0
 Rref = 10.0
-
 
 while true
   voltage = adc.read() # 電圧値の読み込み
