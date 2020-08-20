@@ -34,19 +34,19 @@ $ make flash monitor
 スイッチとLEDを連動させたプログラムです。
 mrblib/loops/master.rb に以下のように書きます。
 ``` ruby
-1  led1 = Pin.new( 13, Pin::OUT )
-2  sw1  = Pin.new( 34, Pin::IN, Pin::PULL_UP )
-3 
-4  while true
-5 
-6    if (sw1.value == 1)
-7      led1.on
-8    else
-9      led1.off
-10   end
-11 
-12   sleep 1
-13 end
+led1 = Pin.new( 13, Pin::OUT )
+sw1  = Pin.new( 34, Pin::IN, Pin::PULL_UP )
+
+while true
+
+  if (sw1.value == 1)
+    led1.on
+  else
+    led1.off
+  end
+ 
+  sleep 1
+end
 ```
 スイッチをON/OFFするとLEDが点灯/消灯するプログラムです。  
 1 行目: LED の接続されているピン (GPIO 13) を出力に設定。  
