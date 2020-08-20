@@ -9,9 +9,12 @@ $ cd mrubyc-01-gpio
 # L チカ
 電子工作における Hello World と言えるLEDライトの点滅を実行するためのプログラムを作成します.  
  mrblib/loops/master.rb に以下のように書く. これは1 番目の LED(GPIO 13) を1秒毎に点灯・消灯するプログラムです.
-``` ruby {.line-number}
+``` ruby 
+#インスタンスの作成
+#LEDの接続されているピン（GPIO 13）を出力に設定.
 led1 = Pin.new( 13, Pin::OUT )  
-  
+
+#以下で while 文を用いて led の on of を繰り返す。  
 while true  
   led1.on  
   sleep 1  
@@ -20,10 +23,6 @@ while true
   sleep 1  
 end  
 ```
-1行目ではインスタンスの作成を行っています.
-LEDの接続されているピン（GPIO 13）を出力に設定.  
-  
-3行目以下では while 分を用いて led の on of を繰り返します。  
   
 コンパイルと実行を行います。
 ```
