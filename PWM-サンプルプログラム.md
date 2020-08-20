@@ -15,7 +15,7 @@ pwm0.freq(5000)
 #デューティー比の設定. 128 /256 = 50%  
 pwm0.duty(128)
 ```  
-クラスの定義は [mrblib/models/pwm.rb]()  
+クラスの定義は [mrblib/models/pwm.rb](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/models/pwm.rb)  
 デューティ比について、現在はデフォルト 8 bit = 256になっています.  
 コンパイルと実行を行う
 ```
