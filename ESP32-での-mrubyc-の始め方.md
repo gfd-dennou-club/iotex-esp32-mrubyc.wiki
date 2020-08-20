@@ -56,10 +56,10 @@ mruby/c のコードはプロジェクトディレクトリ内の mrblib/loops �
 mrblib/loops/master.rb というファイルを作成し, 以下のようなプログラムを書き込みます。  
 このプログラムは 5 秒毎に "Hello World!" を延々と表示するものです。  
 ```
-1 while true  
-2   puts "Hello World!"  
-3   sleep 5  
-4 end  
+while true  
+  puts "Hello World!"  
+  sleep 5  
+end  
 ```
 ### ビルドする前に
 ビルドする前に、 ESP32 のデバイス名の確認を行います。  
