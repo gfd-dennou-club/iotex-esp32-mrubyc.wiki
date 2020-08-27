@@ -7,19 +7,19 @@
 ## プログラムの書き方  
 mrblib/loops/master.rb に以下のように書く。
 ``` ruby
-1 # coding: utf-8
-2 
-3 WiFi.init()
-4 #WiFi.setup_ent_peap("id", "ssid", "username", "password")
-5 WiFi.setup_psk("ssid", "key")
-6 WiFi.start()
-7 
-8 HTTPClient.init("http://foo.bar/)  #URL 指定
-9 HTTPClient.invoke()
+# coding: utf-8
+WiFi.init()
+#WiFi.setup_ent_peap("id", "ssid", "username", "password")
+
+#使用するwi-fiのSSID及びパスワードをそれぞれ" "の中に入れる
+WiFi.setup_psk("ssid", "key")
+WiFi.start()
+
+#サイトのURLを(" ")の中に入れる  
+HTTPClient.init("http://foo.bar/)  #URL 指定
+HTTPClient.invoke()
 ```
-4行目で、使用するwi-fiのSSID及びパスワードをそれぞれ" "の中に入れる
-8行目で、サイトのURLを(" ")の中に入れる
-  
+
 ## プログラムの実行  
 以下のように実行する
 ```
