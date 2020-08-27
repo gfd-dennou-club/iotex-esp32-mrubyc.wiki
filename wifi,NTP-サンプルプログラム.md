@@ -8,7 +8,7 @@ $ git clone https://github.com/gfd-dennou-club/iotex-esp32-mrubyc.git mrubyc-05-
 $ cd mrubyc-05-wifi
 ```
 mrblib/loops/master.rb に以下のように書く。
-```
+``` ruby
 # coding: utf-8
 
 WiFi.init()
