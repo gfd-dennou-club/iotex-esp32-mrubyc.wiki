@@ -20,7 +20,7 @@ mrblib/loops/master.rb に以下のように書く.
   
 クラスの定義は [mrblib/models/pwm.rb](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/models/pwm.rb)  
 デューティ比について、現在はデフォルト 8 bit = 256になっています.  
-コンパイルと実行を行う
+### コンパイルと実行を行う
 ```
 $ make  
 $ make flash monitor
