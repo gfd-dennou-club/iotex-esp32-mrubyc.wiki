@@ -27,7 +27,6 @@ $ make flash monitor
 スイッチとLEDを連動させたプログラムです。
 スイッチをON/OFFするとLEDが点灯/消灯するプログラムです。  
 [サンプルプログラム](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/loops/master.rb.gpio-2) 
-``` ruby
 1行目  
 LED の接続されているピン (GPIO 13) を出力に設定。  
 2行目  
