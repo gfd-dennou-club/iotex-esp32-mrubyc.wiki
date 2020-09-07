@@ -25,28 +25,18 @@ $ make flash monitor
 ```
 ## Lチカとスイッチ  
 スイッチとLEDを連動させたプログラムです。
-mrblib/loops/master.rb に以下のように書きます。
+スイッチをON/OFFするとLEDが点灯/消灯するプログラムです。  
+[サンプルプログラム](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/loops/master.rb.gpio-2) 
 ``` ruby
-#LED の接続されているピン (GPIO 13) を出力に設定。  
-led1 = Pin.new( 13, Pin::OUT )
-#スイッチの接続されているピン (GPIO 34) を入力に設定。 プルアップする。
-sw1  = Pin.new( 34, Pin::IN, Pin::PULL_UP )
+1行目  
+LED の接続されているピン (GPIO 13) を出力に設定。  
+2行目  
+スイッチの接続されているピン (GPIO 34) を入力に設定。 プルアップする。
 
-#while 文でスイッチがオン (値が1) の時に led を on にする。 
-while true
-
-  if (sw1.value == 1)
-    led1.on
-  else
-    led1.off
-  end
- 
-  sleep 1
-end
-```
-
+4行目以下  
+while 文でスイッチがオン (値が1) の時に led を on にする。 
   
-コンパイルと実行を行う。
+## コンパイルと実行を行う。
 ```
 $ make
 
