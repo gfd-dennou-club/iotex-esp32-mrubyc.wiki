@@ -11,6 +11,20 @@ $ cd mrubyc-01-gpio
  mrblib/loops/master.rb に以下のように書く. これは1 番目の LED(GPIO 13) を1秒毎に点灯・消灯するプログラムです.  
   
 [サンプルプログラム](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/loops/master.rb.gpio-1)  
+   
+一行目
+#インスタンスの作成
+#LEDの接続されているピン（GPIO 13）を出力に設定.
+
+三行目以下
+#以下で while 文を用いて led の on of を繰り返す。  
+while true  
+  led1.on  
+  sleep 1  
+  
+  led1.off  
+  sleep 1  
+end  
   
 コンパイルと実行を行います。
 ```
