@@ -18,7 +18,7 @@ LEDの接続されているピン（GPIO 13）を出力に設定.
 
 三行目以下で while 文を用いて led の on of を繰り返す。  
   
-コンパイルと実行を行います。
+#コンパイルと実行を行います。
 ```
 $ make  
 $ make flash monitor  
