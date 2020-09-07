@@ -26,12 +26,13 @@ $ make flash monitor
 ## Lチカとスイッチ  
 スイッチとLEDを連動させたプログラムです。
 スイッチをON/OFFするとLEDが点灯/消灯するプログラムです。  
-[サンプルプログラム](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/loops/master.rb.gpio-2) 
+  
+[サンプルプログラム](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/loops/master.rb.gpio-2)  
+  
 1行目  
 LED の接続されているピン (GPIO 13) を出力に設定。  
 2行目  
 スイッチの接続されているピン (GPIO 34) を入力に設定。 プルアップする。
-
 4行目以下  
 while 文でスイッチがオン (値が1) の時に led を on にする。 
   
