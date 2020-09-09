@@ -11,7 +11,7 @@ $ cd mrubyc-04-i2c
 ```
 # プログラムの作成  
 LCDに最初の10秒間"Hello! from ESP"と表示させ、その後に時刻を表示させるようにする。  
-[サンプルプログラム](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/loops/master.rb.i2c)を以下のように変える。  
+[サンプルプログラム](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/loops/master.rb.i2c)
 3行目  
 I2C 初期化  
 8行目  
