@@ -13,15 +13,15 @@ $ cd mrubyc-04-i2c
 LCDに最初の10秒間"Hello! from ESP"と表示させ、その後に時刻を表示させるようにする。  
 [サンプルプログラム](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/loops/master.rb.i2c)  
 3行目  
-I2C 初期化  
+　I2C 初期化  
 8行目  
-LCD 初期化  
+　LCD 初期化  
 11行目以下  
-LCD に "Hello World" 表示  
+　LCD に "Hello World" 表示  
 18行目  
-RTC 初期化. 時刻設定    
+　RTC 初期化. 時刻設定    
 24行目以下
-時刻表示  
+　時刻表示  
   
 **mrblib/models/i2c.rb**を以下のように書く　　
 ``` ruby
