@@ -19,8 +19,8 @@ LCDに最初の10秒間"Hello! from ESP"と表示させ、その後に時刻を�
 11行目以下  
 　LCD に "Hello World" 表示  
 18行目  
-　RTC 初期化. 時刻設定    
-24行目以下
+　RTC 初期化. 時刻設定  
+24行目以下  
 　時刻表示  
   
 **mrblib/models/i2c.rb**を以下のように書く　　
