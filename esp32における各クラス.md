@@ -2,7 +2,7 @@
 
 クラス名のリンクに飛ぶと、各ライブラリのコードに飛びます。
     
-## [GPIO](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/models/pin.rb)
+## [PIN](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/models/pin.rb)
 RBoardにおけるPinの入出力を操作するクラスです。  
   
 ## [PWM](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/models/pwm.rb)
