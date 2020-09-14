@@ -12,5 +12,6 @@ RBoardにおけるPinの入出力を操作するクラスです。
 アナログ信号をデジタル信号に、デジタル信号をアナログ信号に変換するクラスです。
   
 ## [I2C](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/models/i2c.rb)
+デバイス同士の接続に用いるクラスです。
 
   
