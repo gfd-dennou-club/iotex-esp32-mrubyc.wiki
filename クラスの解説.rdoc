@@ -1,47 +1,70 @@
-
-# GPIO
+= GPIO : 汎用デジタル入出力  
 コードURL ​https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/models/gpio.rb  
-汎用デジタル入出力  
-基本は1bitずつですが、機器によっては数ビットまとめて入出力ができる場合もあるでしょう。
-​
-## コンストラクタ
-### GPIO.new( machine dependent parameters )
-​
-​## コンストラクタ外からの再初期化    
-### GPIO.init  
 
-## 出力　ピンを0か1に設定  
-### GPIO.write  
-​
-## 入力値0または1を取得  
-### GPIO.read
+== Constructor
+GPIO.new( pin, mode, pull_mode )
+* pin : GPIO PIN number
+* mode : GPIO::IN or GPIO::OUT
+* pull_mode : use GPIO::PULL_UP if necessary
 
-## 入出力方向設定
-###　GPIO.setmode
+example
+   led1 = GPIO.new( 13, GPIO::OUT ) # create output pin on GPIO13
+    
+   sw1  = GPIO.new( 34, GPIO::IN, GPIO::PULL_UP )  # create output pin on GPIO34 (enable internal pull-up resistor)
 
-## pullmodeを設定 holdを解除したければ "nil" を渡す  
-### GPIO.setpullmode
+== Output
+GPIO.write( value )
+* value : 0 (low) or 1 (high)
 
-## irqハンドラーの設定
-### GPIO.irq
+example
+  led1.write(1)    # set pin to "high" level
+  led1.write(0)    # set pin to "low" level
 
-## ハンドラーの発火　0.01病に一度自動で実行される
-### GPIO.__check_handler()
+== Input
+GPIO.read( )
 
-# ADC
+example
+  value = sw1.read()  # read from input pin (0 or 1)
+
+== IRQ handler
+GPIO.irq(callback)
+* GPIO.setpullmode(GPIO::PULL_HOLD)
+
+example
+   # スイッチ１にIRQを登録し、スイッチ１に変更があるたびにcallback関数が呼ばれるようにする
+   sw1.irq(callback)
+
+   while true
+     # スイッチ１の値に応じてLED1の出力を切り替える
+     if (sw1.read == 1)
+       led1.write(1)
+     else
+       led1.write(0)
+     end
+
+     # スイッチ２がONであれば、LED1をホールドモード(解除されるまで対象の値が動かない)にする
+     # OFFであれば、ホールドモードを解除する
+     if(sw2.read == 1)
+       led1.setpullmode(GPIO::PULL_HOLD)
+     else
+       led1.setpullmode(nil)
+     end
+     sleep 1
+   end
+
+= ADC : 汎用の電圧入力
 ​コードURL https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/models/adc.rb  
-電圧入力  
-汎用の電圧入力です。入力範囲などは、機器によって異なります。
+
+== Constructor
+ADC.new( pin, often, width )
+* pin : 
+* often : 
+* width : 
 ​
-## コンストラクタ
-### ADC.new( Pin, often, width )
-​
-例 
-```
-adc1 = ADC.new( 39, ADC::ATTEN_11DB, ADC::WIDTH_12BIT ) 
-```
-​
-## 入力
+example 
+   adc1 = ADC.new( 39, ADC::ATTEN_11DB, ADC::WIDTH_12BIT ) 
+
+​== Read## 入力
 ### read() -> Float
 ​
 例 
