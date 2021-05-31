@@ -28,10 +28,21 @@ example
 
 == IRQ handler
 GPIO.irq(callback)
-* GPIO.setpullmode(GPIO::PULL_HOLD)
+  * callback : function created by user
+
+GPIO.setpullmode( mode )
+  * mode : GPIO::PULL_HOLD or nil
 
 example
+   led1 = GPIO.new( 13, GPIO::OUT )
+   sw1  = GPIO.new( 34, GPIO::IN, GPIO::PULL_UP )
+   sw2  = GPIO.new( 35, GPIO::IN, GPIO::PULL_UP )
+
    # スイッチ１にIRQを登録し、スイッチ１に変更があるたびにcallback関数が呼ばれるようにする
+   callback = Proc.new { |p|
+     print(p)
+     puts("called")
+   }
    sw1.irq(callback)
 
    while true
@@ -52,12 +63,52 @@ example
      sleep 1
    end
 
-= ADC : 汎用の電圧入力
+= PWM : pulse width modulation
+コードURL https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/models/pwm.rb  
+
+== Constructor
+
+PWM.new( pin, freq, duty )
+* pin : GPIO PIN number
+* freq : frequency
+* duty : duty
+
+example
+  pwm1 = PWM( 15 )     # create PWM object from a GPIO 15
+  pwm2 = PWM( 15, freq=20000, duty=512) # create and configure in one go
+
+== set frequency
+
+PWM.freq( freq )
+* freq : frequency
+
+example
+  pwm1.freq(1000)         # set frequency
+
+== set duty
+
+PWM.duty( duty )
+* duty : duty (0 <= duty <= 1)
+
+example
+   pwm1 = pwm0.duty(200)          # set duty cycle
+
+== stop
+PWM.deinit()
+
+example
+   pwm1.deinit()           # turn off PWM on the pin
+
+== TODO
+  pwm0.freq()             # get current frequency
+  pwm0.duty()             # get current duty cycle
+
+= ADC : analog to digital conversion
 ​コードURL https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/models/adc.rb  
 
 == Constructor
 ADC.new( pin, often, width )
-* pin : 
+* pin : GPIO PIN number
 * often : 
 * width : 
 ​
