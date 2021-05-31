@@ -109,23 +109,23 @@ example
 == Constructor
 ADC.new( pin, often, width )
 * pin : GPIO PIN number
-* often : 
-* width : 
+* often : set input attenuation (voltage range roughly 0.0v - 3.6v) with ATTEN_0DB, ATTEN_2DB, ATTEN_6DB, and ATTEN_11DB
+* width : set return values across voltage range 0.0v - 1.0v with WIDTH_9BIT, WIDTH_10BIT, WIDTH_11BIT, and WIDTH_12BIT
 ​
 example 
-   adc1 = ADC.new( 39, ADC::ATTEN_11DB, ADC::WIDTH_12BIT ) 
+   adc1 = ADC.new( 39, ADC::ATTEN_11DB, ADC::WIDTH_9BIT ) 
+        # create ADC object on ADC pin
+        # set 11dB input attenuation (voltage range roughly 0.0v - 3.6v)
+        # set 9 bit return values (returned range 0-511) across voltage range 0.0v - 1.0v
 
-​== Read## 入力
-### read() -> Float
+​== Read
+ADC.read() -> Float
 ​
-例 
-```
-voltage = adc1.read()		# val = 0.0 - 2.048
-```
-​
-​
-​
-# シリアル通信 UART
+example 
+  value = adc.read()    # read value using the newly configured attenuation and width
+
+
+シリアル通信 UART
 UARTシリアルインターフェースを扱います。
 ​
 ## コンストラクタ
