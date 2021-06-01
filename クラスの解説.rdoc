@@ -124,6 +124,39 @@ example
   value = adc.read()    # read value using the newly configured attenuation and width
 
 
+=シリアル通信 I2C
+​コードURL https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/models/i2c.rb  
+
+== コンストラクタ
+I2C.new( scl ,sda, freq, port )
+* scl: SCL PIN
+* sda: SDA PIN
+* freq: frequency (default 40000)
+* port: port (default 0)
+​
+example
+   i2c = I2C.new(0,22,21)
+
+== 出力
+I2C.write( i2c_adrs_7, [data1, data2,...] )
+* i2c_adrs_7: I2C address
+* [data1, data2, ...]: data array
+​
+example
+   i2c.write( i2c_ADRS_7, 0x02, 0x16, 0x00 )
+
+== 入力
+I2C.read_integer( i2c_adrs_7, read_bytes )
+* i2c_adrs_7: I2C address
+* read_bytes: read_bytes (integer)
+
+example​
+   s = i2c.read_integer( ADRS, 2) #指定されたバイト数のデータを読み込む.
+​​
+
+
+
+
 シリアル通信 UART
 UARTシリアルインターフェースを扱います。
 ​
@@ -180,51 +213,7 @@ uart1.clear_rx_buffer()
 ​
 ​
 ​
-# シリアル通信 I2C
-I2Cシリアルインターフェースを扱います。
-​
-## コンストラクタ
-### I2C.new( port, scl ,sda )
-​
-例 (mruby/c devkit 02)
-```
-i2c = I2C.new(0,22,21)
-```
-​
-## 出力
-### write( i2c_adrs_7, data1, data2,... )
-指定されたバイトを順次出力します。
-​
-例 (mruby/c devkit 02)
-```
-i2c.write( i2c_ADRS_7, 0x02, 0x16, 0x00 )
-```
-​
-### write( i2c_adrs_7, "string" )
-指定された文字列を出力します。
-​
-例 (mruby/c devkit 02)
-```
-i2c.write( ADRS, "string" )
-```
-​
-## 入力
-### read( i2c_adrs_7, read_bytes, *params ) -> String
-指定されたバイト数のデータを読み込みます。指定されたバイト数のデータが到着していない場合、ブロックします。  
-paramsを指定することで、read前にparamsを出力します。すなわち、以下のシーケンスとなります。
-​
-```
-	(S) - ADRS7 (W)(A) - [params ...] - (Sr) - ADRS7 (R)(A) - data_1 (A)... data_n (A|N) - (P)
-	S : Start condition	P : Stop condition
-	Sr: Repeated start condition
-	A : Ack	N : Nack
-```
-​
-例 (mruby/c devkit 02)
-```
-s = i2c.read( ADRS, 2, 0xfe )		# 0xfeレジスタから2バイト取得
-```
-​
+
 ​
 # シリアル通信 SPI
 SPIシリアルインターフェースを扱います。
