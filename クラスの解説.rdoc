@@ -154,7 +154,7 @@ example​
    s = i2c.read_integer( ADRS, 2) #指定されたバイト数のデータを読み込む.
 ​​
 
-
+= 以下，未整理
 
 
 シリアル通信 UART
