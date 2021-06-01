@@ -71,7 +71,7 @@ example
 PWM.new( pin, freq, duty )
 * pin : GPIO PIN number
 * freq : frequency
-* duty : duty
+* duty : duty (default: 8 bit counter)
 
 example
   pwm1 = PWM( 15 )     # create PWM object from a GPIO 15
@@ -88,10 +88,10 @@ example
 == set duty
 
 PWM.duty( duty )
-* duty : duty (0 <= duty <= 1)
+* duty : duty 
 
 example
-   pwm1 = pwm0.duty(200)          # set duty cycle
+   pwm1 = pwm0.duty(200)          # set duty cycle. default 8 bit.
 
 == stop
 PWM.deinit()
