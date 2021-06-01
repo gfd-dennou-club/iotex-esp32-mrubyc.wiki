@@ -88,7 +88,7 @@ PWM.duty( duty )
 * duty : duty (default 8 bit counter) 
 
 example
-   pwm1 = pwm0.duty(200)          # set duty cycle. default 8 bit.
+   pwm1 = pwm0.duty(128)          # set duty cycle. the value of 128 means duty ratio is 0.5 (default 8 bit).
 
 == stop
 PWM.deinit()
