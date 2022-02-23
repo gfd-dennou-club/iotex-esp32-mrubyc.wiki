@@ -1,5 +1,6 @@
 # VEML6070
 UV光センサ
+コードURL: https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/example/master.rb.veml6070
 ## コンストラクタ
 VEML6070.new(i2c)
 
@@ -33,6 +34,8 @@ uv_index = veml6070.get_uv_index
 ```
 # TMP007
 非接触温度センサ
+
+コードURL: https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/example/master.rb.tmp007
 ## コンストラクタ
 TMP007.new(i2c)
 
@@ -74,6 +77,8 @@ objt = tmp007.read_obj_temp_c
 ```
 # Si7021
 温湿度センサ
+
+コードURL: https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/example/master.rb.si7021
 ## コンストラクタ
 Si7021.new(i2c)
 
@@ -145,6 +150,8 @@ si7021.heater_status ? puts("ENABLED") : puts("DISENABLE")
 ```
 # MCP9808
 温度センサ
+
+コードURL: https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/example/master.rb.mcp9808
 ## コンストラクタ
 MCP9808.new(i2c)
 
