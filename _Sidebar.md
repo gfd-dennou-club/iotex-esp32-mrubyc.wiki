@@ -5,3 +5,5 @@
 **・** [サンプルプログラム](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/wiki/GPIO-IN,-OUT-%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0(mruby-c))
 
 **・** [クラスの解説](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/wiki/%E3%82%AF%E3%83%A9%E3%82%B9%E3%81%AE%E8%A7%A3%E8%AA%AC)
+
+**・** [クラスの解説(I2Cセンサ)](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/wiki/%E3%82%AF%E3%83%A9%E3%82%B9%E3%81%AE%E8%A7%A3%E8%AA%AC(I2C%E3%82%BB%E3%83%B3%E3%82%B5))
