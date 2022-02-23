@@ -221,3 +221,28 @@ example
 ```
 temp_f = mcp9808.read_temp_f
 ```
+# TMG39931
+照度/カラー/近接センサ
+
+コードURL: https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/example/master.rb.tmg39931
+## コンストラクタ
+TMG39931.new(i2c)
+
+* i2c : I2C class object
+
+example
+```
+i2c = I2C.new(22, 21)
+tmg39931 = TMG39931.new(i2c)
+```
+## 初期化
+TMG39931.init()
+
+example
+```
+if !tmg39931.init
+  puts 'Device not found. Check wiring.'
+else
+  ...
+end
+```
