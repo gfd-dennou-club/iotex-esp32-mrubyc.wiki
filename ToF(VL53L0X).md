@@ -3,9 +3,9 @@
 
 コードURL: https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/models/vl53l0x.rb
 
-サンプルコード1(Continuous): https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/example/master.rb.vl53l0x-1
+サンプルコード1(連続距離測定): https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/example/master.rb.vl53l0x-1
 
-サンプルコード2(Single): https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/example/master.rb.vl53l0x-2
+サンプルコード2(単発距離測定): https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/example/master.rb.vl53l0x-2
 ## コンストラクタ
 VL53L0X.new(i2c)
 
