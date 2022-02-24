@@ -63,6 +63,66 @@ mruby をインストールする。
 $ rbenv install mruby-2.1.0
 ```
 
+## iotex-esp32-mrubyc の環境設定
+
+rubyのコードを書き換える度にファームウェア毎アップロードしていたのを、rubyのバイナリデータをFlashの一部にSPIFFSを利用してアップロードし、実行する機能です。
+
+rubyのバイナリデータをSPIFFS用のイメージにする「[mkspiffs](https://github.com/igrr/mkspiffs)」が必要になります。
+
+■ mkspiffsのビルド方法
+```shell
+$ git clone https://github.com/igrr/mkspiffs
+$ cd mkspiffs
+$ git submodule update --init
+$ ./build_all_configs.sh --esp-idf
+```
+
+■ mkspiffsの確認とインストール
+```shell
+$ ./mkspiffs --version
+mkspiffs ver. 0.2.3-7-gf248296
+Build configuration name: esp-idf
+SPIFFS ver. 0.3.7-5-gf5e26c4
+Extra build flags: -DSPIFFS_OBJ_META_LEN=4
+SPIFFS configuration:
+  SPIFFS_OBJ_NAME_LEN: 32
+  SPIFFS_OBJ_META_LEN: 4.  # ここが「4」になっていること
+  SPIFFS_USE_MAGIC: 1
+  SPIFFS_USE_MAGIC_LENGTH: 1
+  SPIFFS_ALIGNED_OBJECT_INDEX_TABLES: 0
+$ sudo cp ./mkspiffs /usr/local/bin/
+```
+
+■ファームウェアの書き込み
+```shell
+$ cd iotex-esp32-mrubyc
+$ make menuconfig
+    IoTeX ESP32 mrubyc Configuration  --->
+          [ ] USE ESP32 Firmware Flash # チェックを外し、Ctrl+Sで保存
+$ make flash         
+```
+
+■SPIFFSへの書き込み
+```shell
+$ make sdc
+$ make spiffs #以降はmrblib/loop/master.rbを書き換えたらこのコマンドを実行するだけでOK
+```
+
+■従来のファームウェアに戻す
+```shell
+$ cd iotex-esp32-mrubyc
+$ make menuconfig
+    IoTeX ESP32 mrubyc Configuration  --->
+          [*] USE ESP32 Firmware Flash # チェックを入れて、Ctrl+Sで保存
+$ make adc flash
+```
+
+■その他
+・Flashの領域はpartition.csvで管理されており、ESP32のSPIFFSで設定できる最小サイズである16KB(0x4000)に設定してあります。現状のExample内のコードであれば十分収まる範囲です。
+
+
+
+
 ## 動作確認  
 IoTexの[mrubyc環境利用の基礎知識](http://www.gfd-dennou.org/arch/iotex/es/mrubyc_2020/lecture_mrubyc_00-basic.htm)を見ながらHello Warldを表示するプログラムを書く。   
 
