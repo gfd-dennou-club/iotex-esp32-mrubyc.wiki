@@ -5,6 +5,28 @@
 UARTをPCで使用できるようにする内臓USBシリアルコンバータが含まれているか  
 を事前に確認しておきましょう。  
 
+### ESP-IDF 環境の構築
+ESP32 マイコンの標準開発環境である ESP-IDF をインストールする．なお，ESP-IDF を使う前にいちいち export.sh を実行するのは面倒なので, ~/.bashrc に追加しておくとよいだろう.
+
+```
+$ sudo apt-get install git wget flex bison gperf python3 python3-pip python3-setuptools python3-serial python3-click python3-cryptography python3-future python3-pyparsing python3-pyelftools python3-libusb1 cmake ninja-build ccache
+$ sudo update-alternatives --install /usr/bin/python python /usr/bin/python3 10
+
+$ mkdir ~/esp
+$ cd ~/esp
+$ git clone --recursive -b v4.2.2 https://github.com/espressif/esp-idf.git
+$ cd esp-idf
+$ ./install.sh
+
+$ . ./export.sh 
+```
+
+Debian 系の場合は，ユーザを dialout グループに入れておかないとセンサに書き込みができない．
+
+```
+# usermod -a -G dialout <自分のユーザ名>
+```
+
 ### 次にmruby/c環境の作成をする<br>
 mrubyのビルドにはCRubyが必要となります。  
 ここでは複数のRubyをシステム内に共存させるためのツール**rbenv**を使用します。  
