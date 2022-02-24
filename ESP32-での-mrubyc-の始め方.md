@@ -154,9 +154,9 @@ TOP から Serial flasher config を選択し、"Default serial port" を先に�
 $ make  
 ```  
 ### マイコンへの書き込みと標準出力の表示  
-マイコンに書き込むのは make flash コマンド、  
+マイコンに書き込むのは make spiffs コマンド (但し，make flash コマンドを最初に 1 回行う必要あり)、  
 標準出力を表示するのは make monitor コマンドです。  
-まとめて make flash monitor としても良いです。  
+まとめて make spiffs monitor としても良いです。  
 また、 puts や print で何らかの情報を書き出すようにしている場合は make monitor する必要があります。  
 プログラムのマイコンへの書き込みが終了すれば, "Leaving...." "Hard resetting via RTS pin..." といった表示がなされます。  
 プログラム中で "printf("Hello world!\n");" と書いたのを表示させたければ, make monitor する必要があります。  
