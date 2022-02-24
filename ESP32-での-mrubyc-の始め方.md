@@ -6,7 +6,7 @@ UARTをPCで使用できるようにする内臓USBシリアルコンバータ�
 を事前に確認しておきましょう。  
 
 ### ESP-IDF 環境の構築
-ESP32 マイコンの標準開発環境である ESP-IDF をインストールする．なお，ESP-IDF を使う前にいちいち export.sh を実行するのは面倒なので, ~/.bashrc に追加しておくとよいだろう.
+ESP32 マイコンの標準開発環境である ESP-IDF をインストールする．ESP-IDF のバージョンは 4.2.2 にすること．なお，ESP-IDF を使う前にいちいち export.sh を実行するのは面倒なので, ~/.bashrc に追加しておくとよいだろう.
 
 ```
 $ sudo apt-get install git wget flex bison gperf python3 python3-pip python3-setuptools python3-serial python3-click python3-cryptography python3-future python3-pyparsing python3-pyelftools python3-libusb1 cmake ninja-build ccache
