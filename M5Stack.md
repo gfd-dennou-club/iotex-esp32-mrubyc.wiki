@@ -1,5 +1,5 @@
 # M5Stack本体
-## ILI9342C: カラーディスプレイ
+## [ILI9342C](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/wiki/ILI934X): カラーディスプレイ
 ## その他
 搭載されているボタンやスピーカーは他のESP32搭載ボードと同様に利用可能
 
