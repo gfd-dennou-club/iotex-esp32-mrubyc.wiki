@@ -10,7 +10,7 @@ $ cd mrubyc-01-gpio
 電子工作における Hello World と言えるLEDライトの点滅を実行するためのプログラムを作成します.  
  mrblib/loops/master.rb に以下のように書く. これは1 番目の LED(GPIO 13) を1秒毎に点灯・消灯するプログラムです.  
   
-[サンプルプログラム](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/loops/master.rb.gpio-1)  
+[サンプルプログラム](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/example/master.rb.gpio-1)  
    
 一行目  
 インスタンスの作成  
@@ -27,7 +27,7 @@ $ make flash monitor
 スイッチとLEDを連動させたプログラムです。
 スイッチをON/OFFするとLEDが点灯/消灯するプログラムです。  
   
-[サンプルプログラム](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/loops/master.rb.gpio-2)  
+[サンプルプログラム](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/example/master.rb.gpio-2)  
   
 1行目  
 LED の接続されているピン (GPIO 13) を出力に設定。  
