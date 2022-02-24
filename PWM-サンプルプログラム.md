@@ -10,7 +10,7 @@ $ cd mrubyc-02-pwm
 mrblib/loops/master.rb に以下のように書く.  
 
 
-[サンプルプログラム](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/loops/master.rb.pwm)  
+[サンプルプログラム](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/example/master.rb.pwm-1)  
 1行目  
 インスタンスの作成. スピーカの接続されているピン (GPIO 15) を使う設定に.  
 3行目  
