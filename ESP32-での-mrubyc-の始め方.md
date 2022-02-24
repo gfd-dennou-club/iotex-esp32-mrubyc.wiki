@@ -32,9 +32,6 @@ Debian 系の場合は，ユーザを dialout グループに入れておかな�
 mrubyのビルドにはCRubyが必要となります。  
 ここでは複数のRubyをシステム内に共存させるためのツール**rbenv**を使用します。  
 
-### Rubyをインストール<br>
-rbenv をインストールする.  
-
 ```
 $ cd $HOME
 $ git clone https://github.com/rbenv/rbenv.git $HOME/.rbenv
