@@ -7,3 +7,17 @@ M5Stack Basicでの型番はILI9342C
 
 サンプルコード: 
 ## コンストラクタ
+ILI934X.new(mosi, clk, cs, dc, rst, bl)
+
+* mosi : 
+* clk : 
+* cs : 
+* dc : 
+* rst : 
+* bl : 
+
+example
+```
+display = ILI934X.new(23, 18, 14, 17, 33, 32)
+```
+## 
