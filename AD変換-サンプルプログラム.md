@@ -6,7 +6,7 @@ $ git clone https://github.com/gfd-dennou-club/iotex-esp32-mrubyc.git mrubyc-03-
 $ cd mrubyc-03-adc
 ```
   
-[サンプルプログラム](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/loops/master.rb.adc)
+[サンプルプログラム](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/example/master.rb.adc)
   
 クラスの定義は [mrblib/models/adc.rb](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/mrblib/models/adc.rb)  
 　第 1 引数: サーミスタが接続されているピンを指定。  
