@@ -8,7 +8,7 @@ $ git clone https://github.com/gfd-dennou-club/iotex-esp32-mrubyc.git mrubyc-05-
 $ cd mrubyc-05-wifi
 ```
 mrblib/loops/master.rb に以下のように書く。
-[サンプルプログラム](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/wiki/wifi,NTP-%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0)  
+[サンプルプログラム](https://github.com/gfd-dennou-club/iotex-esp32-mrubyc/blob/master/example/master.rb.wifi)  
   
 
   
