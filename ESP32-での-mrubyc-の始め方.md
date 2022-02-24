@@ -5,7 +5,7 @@
 UARTをPCで使用できるようにする内臓USBシリアルコンバータが含まれているか  
 を事前に確認しておきましょう。  
 
-### ESP-IDF 環境の構築
+## ESP-IDF 環境の構築
 ESP32 マイコンの標準開発環境である ESP-IDF をインストールする．ESP-IDF のバージョンは 4.2.2 にすること．なお，ESP-IDF を使う前にいちいち export.sh を実行するのは面倒なので, ~/.bashrc に追加しておくとよいだろう.
 
 ```
@@ -27,7 +27,8 @@ Debian 系の場合は，ユーザを dialout グループに入れておかな�
 # usermod -a -G dialout <自分のユーザ名>
 ```
 
-### 次にmruby/c環境の作成をする<br>
+## mruby/c環境の構築
+
 mrubyのビルドにはCRubyが必要となります。  
 ここでは複数のRubyをシステム内に共存させるためのツール**rbenv**を使用します。  
 
@@ -95,6 +96,7 @@ $ sudo cp ./mkspiffs /usr/local/bin/
 
 ■ファームウェアの書き込み
 ```shell
+$  git clone https://github.com/gfd-dennou-club/iotex-esp32-mrubyc.git 
 $ cd iotex-esp32-mrubyc
 $ make menuconfig
     IoTeX ESP32 mrubyc Configuration  --->
@@ -120,10 +122,7 @@ $ make adc flash
 ■その他
 ・Flashの領域はpartition.csvで管理されており、ESP32のSPIFFSで設定できる最小サイズである16KB(0x4000)に設定してあります。現状のExample内のコードであれば十分収まる範囲です。
 
-
-
-
-## 動作確認  
+## 動作確認 (Hello World)  
 IoTexの[mrubyc環境利用の基礎知識](http://www.gfd-dennou.org/arch/iotex/es/mrubyc_2020/lecture_mrubyc_00-basic.htm)を見ながらHello Warldを表示するプログラムを書く。   
 
 ### プロジェクトの作成　　
