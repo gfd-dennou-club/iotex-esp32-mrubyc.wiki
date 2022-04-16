@@ -56,7 +56,6 @@ $ rbenv install 2.7.5　　
 上のコマンドで、 ruby 2.7.5pXX (XXXX-XX-XX revision XXXXXX) [x86_64-linux] のように出力されれば大丈夫です。  
 
 mruby のインストール  
-mruby をインストールする。
 ```
 $ rbenv install mruby-2.1.0
 ```
