@@ -48,12 +48,13 @@ ruby-build をインストール．
 $ mkdir -p "$(rbenv root)"/plugins  
 $ git clone https://github.com/rbenv/ruby-build.git "$(rbenv root)"/plugins/ruby-build  
 ```
-Ruby のバージョンは 2 系統の最新にすること (2020/03/20 時点で 2.7.5)．
+Ruby のバージョンは 2 系統の最新にすること (2020/04/15 時点で 2.7.6)．
 ```
 $ sudo apt-get install -y libssl-dev libreadline-dev zlib1g-dev　　
-$ rbenv install 2.7.5　　
+$ rbenv install 2.7.6　
+$ rbenv global 2.7.6　
 ```
-上のコマンドで、 ruby 2.7.5pXX (XXXX-XX-XX revision XXXXXX) [x86_64-linux] のように出力されれば大丈夫です。  
+上のコマンドで、 ruby 2.7.6pXX (XXXX-XX-XX revision XXXXXX) [x86_64-linux] のように出力されれば大丈夫です。  
 
 mruby のインストール  
 ```
